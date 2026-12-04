@@ -12,7 +12,7 @@ Create a text file (.txt) containing information about the course - like the fol
 
 DSC 190 - Tools of the Trade
 Days: MWF
-Time: 11:00am - 11:50pm
+Time: 11:00am - 11:50am
 Location: PODEM 1A18
 
 DSC 80 - Practice and Application of Data Science
